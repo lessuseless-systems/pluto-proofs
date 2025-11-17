@@ -1,0 +1,99 @@
+{
+  "platforms": [
+    {
+      "name": "Facebook",
+      "status": "available"
+    },
+    {
+      "name": "TikTok",
+      "status": "unavailable"
+    },
+    {
+      "name": "BuzzFeed",
+      "status": "unavailable"
+    },
+    {
+      "name": "Blogger",
+      "status": "unavailable"
+    },
+    {
+      "name": "GitHub",
+      "status": "unavailable"
+    },
+    {
+      "name": "Dailymotion",
+      "status": "error"
+    },
+    {
+      "name": "Behance",
+      "status": "available"
+    },
+    {
+      "name": "Flickr",
+      "status": "available"
+    },
+    {
+      "name": "Imgur",
+      "status": "unavailable"
+    },
+    {
+      "name": "Slack",
+      "status": "unavailable"
+    },
+    {
+      "name": "Spotify",
+      "status": "unavailable"
+    },
+    {
+      "name": "Quora",
+      "status": "error"
+    },
+    {
+      "name": "Reddit",
+      "status": "error"
+    },
+    {
+      "name": "SlideShare",
+      "status": "unavailable"
+    },
+    {
+      "name": "Twitch",
+      "status": "available"
+    },
+    {
+      "name": "Snapchat",
+      "status": "available"
+    },
+    {
+      "name": "Vimeo",
+      "status": "available"
+    },
+    {
+      "name": "YouTube",
+      "status": "available"
+    },
+    {
+      "name": "Weebly",
+      "status": "unavailable"
+    },
+    {
+      "name": "MySpace",
+      "status": "unavailable"
+    },
+    {
+      "name": "WordPress",
+      "status": "error"
+    },
+    {
+      "name": "SoundCloud",
+      "status": "unavailable"
+    }
+  ],
+  "summary": {
+    "total": 22,
+    "available": 7,
+    "unavailable": 11,
+    "error": 4
+  },
+  "last_updated": "2025-11-17"
+}
